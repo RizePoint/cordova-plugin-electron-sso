@@ -1,0 +1,17 @@
+{
+    "name": "cordova-plugin-file-electron",
+    "version": "1.0.0",
+    "description": "Electron Native Support for Cordova Electron SSO Plugin",
+    "main": "index.js",
+    "keywords": [
+        "cordova",
+        "electron",
+        "sso",
+        "native"
+    ],
+    "author": "Prasun Jajodia",
+    "license": "Apache-2.0",
+    "cordova": {
+        "serviceName": "ElectronSSO"
+    }
+}
