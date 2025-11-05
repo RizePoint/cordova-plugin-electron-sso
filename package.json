@@ -1,0 +1,9 @@
+{
+  "name": "cordova-electron-sso",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Prasun Jajodia",
+  "description": "Cordova Plugin for Electron SSO"
+}
