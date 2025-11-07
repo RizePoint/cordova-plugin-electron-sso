@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
     xmlns:rim="http://www.blackberry.com/ns/widgets"
-    id="cordova-plugin-sso"
+    id="cordova-plugin-electron-sso"
     version="1.0.0">
     <name>Electron SSO</name>
     <description>Cordova Electron SSO Plugin</description>
@@ -13,4 +13,5 @@
             <clobbers target="electronSSO" />
         </js-module>
     </platform>
+
 </plugin>
