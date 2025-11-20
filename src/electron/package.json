@@ -1,5 +1,5 @@
 {
-    "name": "cordova-plugin-file-electron",
+    "name": "cordova-plugin-electron-sso",
     "version": "1.0.0",
     "description": "Electron Native Support for Cordova Electron SSO Plugin",
     "main": "index.js",
